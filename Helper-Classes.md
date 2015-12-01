@@ -15,3 +15,12 @@ Method | Description
 ------ | -----------
 `advanceArm` | Changes the arms' target positions by the specified encoder tick amount.
 `moveArm` | Deprecated, Sets the power of both motors simultaneously.
+
+# Blocker
+
+The Blocker class gets the two servos that control the position of the blocker from the provided `HardwareMap`. It provides easy methods to move the blocker up or down.
+
+Method | Description
+------ | -----------
+`move` | Takes in a Direction and sets the servos to the `UP` position or the `DOWN` position accordingly.
+`toggle` | Toggles the `UP` or `DOWN` state of the servos.
