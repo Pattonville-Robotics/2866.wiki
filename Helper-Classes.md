@@ -24,3 +24,31 @@ Method | Description
 ------ | -----------
 `move` | Takes in a Direction and sets the servos to the `UP` position or the `DOWN` position accordingly.
 `toggle` | Toggles the `UP` or `DOWN` state of the servos.
+
+# ClimbAssist
+
+The `ClimbAssist` class gets the two lift motors and the chain motor from the provided `HardwareMap`. It makes raising the lowering the center section of the robot easier, and facilitates chain motion.
+
+Method | Description
+------ | -----------
+`moveLift` | Sets the lift powers.
+`moveChain` | Sets the chain powers.
+`stopLift` | Stops the lift motion.
+`stopChain` | Stops the chain motion.
+
+# ClimberDumper
+
+The `ClimberDumper` class gets the dumper servo from the provided `HardwareMap`.
+
+Method | Description
+------ | -----------
+`move` | Takes in a direction and moves the servo there.
+
+# ZipRelease
+
+The `ZipRelease` class gets the side servos from the provided `HardwareMap`. It has methods to extend and retract the releases.
+
+Method | Description
+------ | -----------
+`moveLeft` | Moves the left release to the specified position
+`moveRight` | Moves the right release to the specified position
