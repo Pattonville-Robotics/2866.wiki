@@ -6,4 +6,8 @@ The Drive class controls all general autonomous operation on the robot. More nic
 
 ## How to Use
 
+The Drive class requires a LinearOpMode to function properly, and gets the two drive motors and the gyro on initialization. It includes certain methods that write through to the LinearOpMode, such as `waitForNextHardwareCycle()`.
+
 ## Highlights
+
+There are two variants of the `rotateDegrees` method. The first, which is currently the most accurate, uses the gyro sensor to turn. The second uses the radius of the wheelbase to calculate the distance each tread needs to travel in opposite directions for a given degree turn. We use the gyro version because it is more robust when dealing with obstacles than the encoder method.
