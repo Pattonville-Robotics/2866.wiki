@@ -1,6 +1,6 @@
 # MRGyroHelper
 
-The MRGyroHelper class is passed a `ModernRoboticsI2cGyro` object to use.
+The `MRGyroHelper` class is passed a `ModernRoboticsI2cGyro` object to use. It contains helper method for the gyro.
 
 Method | Description
 ------ | -----------
@@ -9,7 +9,7 @@ Method | Description
 
 # ArmController
 
-The ArmController class gets the two arm motors from the provided `HardwareMap`. It contains methods to help performing climbing tasks.
+The `ArmController` class gets the two arm motors from the provided `HardwareMap`. It contains methods to help performing climbing tasks.
 
 Method | Description
 ------ | -----------
@@ -18,7 +18,7 @@ Method | Description
 
 # Blocker
 
-The Blocker class gets the two servos that control the position of the blocker from the provided `HardwareMap`. It provides easy methods to move the blocker up or down.
+The `Blocker` class gets the two servos that control the position of the blocker from the provided `HardwareMap`. It provides easy methods to move the blocker up or down.
 
 Method | Description
 ------ | -----------
