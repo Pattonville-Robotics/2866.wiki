@@ -27,8 +27,6 @@ Method | Description | Interactions
 
 ---
 
----
-
 # ClimbAssist
 
 The `ClimbAssist` class gets the two lift motors and the chain motor from the provided `HardwareMap`. It makes raising the lowering the center section of the robot easier, and facilitates chain motion.
