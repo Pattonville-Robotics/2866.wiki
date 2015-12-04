@@ -27,7 +27,6 @@ Method | Description | Interactions
 
 ---
 ---
----
 
 # ClimbAssist
 
