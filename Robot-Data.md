@@ -1,5 +1,16 @@
 # Robot Data
 
+We use this data to accurately track the robot's position using various sensors. The encoders in the robot's motors can track exactly how many inches the robot has gone.
+
+To find the values we followed this procedure:
+
+1. Make an initial guess for the wheel radius
+2. Move `x` inches foreward
+3. Measure how many inches were *actually* moved, `y`
+4. Multiply the radius guess by `x / y`
+
+The reason this works is because all functions involved with finding the circumference of the wheel and the distance travelled are linear. Any composition of linear functions is itself a linear function, so we can use a simple ratio to correct the value.
+
 Data | Value
 ---- | -----
 Effective Wheel Radius | 1.2906in
