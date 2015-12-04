@@ -26,6 +26,7 @@ Method | Description | Interactions
 `toggle` | Toggles the `UP` or `DOWN` state of the servos. | Servos
 
 ---
+
 ---
 
 # ClimbAssist
