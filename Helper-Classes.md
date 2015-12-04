@@ -13,8 +13,8 @@ The `ArmController` class gets the two arm motors from the provided `HardwareMap
 
 Method | Description
 ------ | -----------
-`advanceArm` | Changes the arms' target positions by the specified encoder tick amount.
-`moveArm` | Deprecated, Sets the power of both motors simultaneously.
+`advanceArm` | Changes the arms' target positions by the specified encoder tick amount. Interacts with motors.
+`moveArm` | Deprecated, Sets the power of both motors simultaneously. Interacts with motors.
 
 # Blocker
 
@@ -22,8 +22,8 @@ The `Blocker` class gets the two servos that control the position of the blocker
 
 Method | Description
 ------ | -----------
-`move` | Takes in a Direction and sets the servos to the `UP` position or the `DOWN` position accordingly.
-`toggle` | Toggles the `UP` or `DOWN` state of the servos.
+`move` | Takes in a Direction and sets the servos to the `UP` position or the `DOWN` position accordingly. Interacts with servos.
+`toggle` | Toggles the `UP` or `DOWN` state of the servos. Interacts with servos.
 
 # ClimbAssist
 
@@ -31,10 +31,10 @@ The `ClimbAssist` class gets the two lift motors and the chain motor from the pr
 
 Method | Description
 ------ | -----------
-`moveLift` | Sets the lift powers.
-`moveChain` | Sets the chain powers.
-`stopLift` | Stops the lift motion.
-`stopChain` | Stops the chain motion.
+`moveLift` | Sets the lift powers. Interacts with motors.
+`moveChain` | Sets the chain powers. Interacts with motors.
+`stopLift` | Stops the lift motion. Interacts with motors.
+`stopChain` | Stops the chain motion. Interacts with motors.
 
 # ClimberDumper
 
@@ -42,7 +42,7 @@ The `ClimberDumper` class gets the dumper servo from the provided `HardwareMap`.
 
 Method | Description
 ------ | -----------
-`move` | Takes in a direction and moves the servo there.
+`move` | Takes in a direction and moves the servo there. Interacts with servos.
 
 # ZipRelease
 
@@ -50,5 +50,5 @@ The `ZipRelease` class gets the side servos from the provided `HardwareMap`. It 
 
 Method | Description
 ------ | -----------
-`moveLeft` | Moves the left release to the specified position
-`moveRight` | Moves the right release to the specified position
+`moveLeft` | Moves the left release to the specified position Interacts with servos.
+`moveRight` | Moves the right release to the specified position Interacts with servos.
