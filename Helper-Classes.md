@@ -25,6 +25,10 @@ Method | Description | Interactions
 `move` | Takes in a Direction and sets the servos to the `UP` position or the `DOWN` position accordingly. | Servos
 `toggle` | Toggles the `UP` or `DOWN` state of the servos. | Servos
 
+---
+---
+---
+
 # ClimbAssist
 
 The `ClimbAssist` class gets the two lift motors and the chain motor from the provided `HardwareMap`. It makes raising the lowering the center section of the robot easier, and facilitates chain motion.
