@@ -25,7 +25,7 @@ Method | Description | Interactions
 `move` | Takes in a Direction and sets the servos to the `UP` position or the `DOWN` position accordingly. | Servos
 `toggle` | Toggles the `UP` or `DOWN` state of the servos. | Servos
 
----
+# Gets cut off in print
 
 # ClimbAssist
 
