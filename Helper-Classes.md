@@ -1,6 +1,6 @@
 # MRGyroHelper
 
-The `MRGyroHelper` class is passed a `ModernRoboticsI2cGyro` object to use. It contains helper method for the gyro.
+This is an example LinearOpMode that shows how to use the Modern Robotics Gyro. The `MRGyroHelper` class is passed a `ModernRoboticsI2cGyro` object to use. It contains helper method for the gyro.
 
 Method | Description | Interactions
 ------ | ----------- | ------------
@@ -18,7 +18,7 @@ Method | Description | Interactions
 
 # Blocker
 
-The `Blocker` class gets the two servos that control the position of the blocker from the provided `HardwareMap`. It provides easy methods to move the blocker up or down.
+The `Blocker` class gets the two servos that control the position of the blocker from the provided `HardwareMap`. It provides easy methods to move the blocker up or down. 
 
 Method | Description | Interactions
 ------ | ----------- | ------------
