@@ -1,6 +1,6 @@
 # Robot Data
 
-We use this data to accurately track the robot's position using various sensors. The encoders in the robot's motors can track exactly how many inches the robot has gone.
+The robot has several values programmed into it. We use this data to accurately track the robot's position using various sensors. The encoders in the robot's motors can track exactly how many inches the robot has gone. By taking these values and the encoders' value, we can determine values like how fast the robot moves, how fast the robot processes orders in relation to speed (by taking ticks per revolution and degree) and how fast the robot moves per tick.
 
 To find the values we followed this procedure:
 
