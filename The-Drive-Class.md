@@ -2,7 +2,7 @@
 
 ## Features
 
-The Drive class controls all general autonomous operation on the robot. More niche code is shunted to the helper classes, while straight movement, rotation, and motor power control are implemented in here. This class includes all conversion ratios for using encoder ticks.
+The Drive class controls all general autonomous operation on the robot. This file also contains the robot data, such as the wheel circumference and wheel radius. It sets the motor names, such as the two motors being "motorLeft" and "motorRight" More niche code is shunted to the helper classes, while straight movement, rotation, and motor power control are implemented in here. This class includes all conversion ratios for using encoder ticks.
 
 ## How to Use
 
