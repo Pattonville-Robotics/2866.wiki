@@ -16,11 +16,11 @@
 </tr>
 <tr>
 <td>LEFT</td>
-<td>None</td>
+<td>Left drive motor</td>
 </tr>
 <tr>
 <td>RIGHT</td>
-<td>None</td>
+<td>Right drive motor</td>
 </tr>
 </table>
 <table>
@@ -118,7 +118,7 @@
 </tr>
 <tr>
 <td>A</td>
-<td>None</td>
+<td>Move arm down</td>
 </tr>
 <tr>
 <td>B</td>
@@ -130,7 +130,7 @@
 </tr>
 <tr>
 <td>Y</td>
-<td>None</td>
+<td>Move arm up</td>
 </tr>
 </table>
 <table>
