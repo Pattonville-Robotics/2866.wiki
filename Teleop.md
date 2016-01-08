@@ -30,11 +30,11 @@
 </tr>
 <tr>
 <td>A</td>
-<td>None</td>
+<td>Move lift down</td>
 </tr>
 <tr>
 <td>B</td>
-<td>None</td>
+<td>Calibrate gyro</td>
 </tr>
 <tr>
 <td>X</td>
@@ -42,7 +42,7 @@
 </tr>
 <tr>
 <td>Y</td>
-<td>None</td>
+<td>Move lift up</td>
 </tr>
 </table>
 <table>
@@ -74,11 +74,11 @@
 </tr>
 <tr>
 <td>LEFT</td>
-<td>None</td>
+<td>Move chain backwards</td>
 </tr>
 <tr>
 <td>RIGHT</td>
-<td>None</td>
+<td>Move chain forwards</td>
 </tr>
 </table>
 <table>
