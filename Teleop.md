@@ -52,11 +52,11 @@
 </tr>
 <tr>
 <td>UP</td>
-<td>None</td>
+<td>Move arm up</td>
 </tr>
 <tr>
 <td>DOWN</td>
-<td>None</td>
+<td>Move arm down</td>
 </tr>
 <tr>
 <td>LEFT</td>
@@ -118,7 +118,7 @@
 </tr>
 <tr>
 <td>A</td>
-<td>Move arm down</td>
+<td>None</td>
 </tr>
 <tr>
 <td>B</td>
@@ -130,7 +130,7 @@
 </tr>
 <tr>
 <td>Y</td>
-<td>Move arm up</td>
+<td>None</td>
 </tr>
 </table>
 <table>
