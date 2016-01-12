@@ -60,11 +60,11 @@
 </tr>
 <tr>
 <td>LEFT</td>
-<td>None</td>
+<td>Toggle left zip release</td>
 </tr>
 <tr>
 <td>RIGHT</td>
-<td>None</td>
+<td>Toggle right zip release</td>
 </tr>
 </table>
 <table>
