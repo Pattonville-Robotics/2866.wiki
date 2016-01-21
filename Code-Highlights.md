@@ -1,5 +1,5 @@
 # The move straight method:
-```
+
 public void moveInches(Direction direction, double inches, double power) {
     if (power > 1 || power < 0)
         throw new IllegalArgumentException("Power must be positive!");
@@ -55,4 +55,3 @@ public void moveInches(Direction direction, double inches, double power) {
 
     this.stopDriveMotors();
 }
-```
