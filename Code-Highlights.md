@@ -1,4 +1,4 @@
-# The move straight method:
+### The move straight method:
 ```
 public void moveInches(Direction direction, double inches, double power) {
     if (power > 1 || power < 0)
