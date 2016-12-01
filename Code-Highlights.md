@@ -1,58 +1,26 @@
-### The move straight method:
+### The Vuforia target-seeking method:
 ```
-public void moveInches(Direction direction, double inches, double power) {
-    if (power > 1 || power < 0)
-        throw new IllegalArgumentException("Power must be positive!");
-    if (inches <= 0)
-        throw new IllegalArgumentException("Distance must be positive!");
+while (linearOpMode.opModeIsActive()) {
+vuforiaNav.getNearestBeaconLocation();
+location = vuforiaNav.getLocation();
+locationTelemetry.setValue(Arrays.toString(location));
 
-    int targetPositionLeft, targetPositionRight;
+double distanceToBeacon = location[1] / VuforiaNav.MM_PER_INCH, distanceFromCenter = location[0] / VuforiaNav.MM_PER_INCH;
 
-    int startPositionLeft = motorLeft.getCurrentPosition();
-    int startPositionRight = motorRight.getCurrentPosition();
+if (FastMath.abs(distanceToBeacon) < 4)
+    break;
 
-    this.waitForNextHardwareCycle();
+Orientation orientation = Orientation.getOrientation(vuforiaNav.getLastLocation(), AxesReference.EXTRINSIC, AxesOrder.XYZ, AngleUnit.DEGREES);
 
-    switch (direction) {
-        case FORWARDS: {
-            int deltaPosition = (int) Math.round(inchesToTicks(inches));
-            targetPositionLeft = startPositionLeft + deltaPosition;
-            targetPositionRight = startPositionRight + deltaPosition;
-            break;
-        }
-        case BACKWARDS: {
-            int deltaPosition = (int) Math.round(inchesToTicks(inches));
-            targetPositionLeft = startPositionLeft - deltaPosition;
-            targetPositionRight = startPositionRight - deltaPosition;
-            break;
-        }
-        default:
-            throw new IllegalArgumentException("Direction must be FORWARDS or BACKWARDS!");
-    }
+double correction = (-distanceFromCenter / 50) + (orientation.thirdAngle / 90);
+Log.e("ANGLE", "Angle: " + orientation.thirdAngle);
 
-    this.waitForNextHardwareCycle();
+double leftPower = approachSpeed + correction;
+double rightPower = approachSpeed - correction;
 
-    motorLeft.setMode(DcMotorController.RunMode.RUN_TO_POSITION);
-    motorRight.setMode(DcMotorController.RunMode.RUN_TO_POSITION);
+powerTelemetry.setValue("Left: " + leftPower + " Right: " + rightPower);
 
-    this.waitForNextHardwareCycle();
-
-    motorLeft.setTargetPosition(targetPositionLeft);
-    motorRight.setTargetPosition(targetPositionRight);
-
-    this.waitForNextHardwareCycle();
-
-    motorLeft.setPower(power);
-    motorRight.setPower(power);
-
-    this.waitForNextHardwareCycle();
-
-    this.linearOpMode.telemetry.addData(TAG, "Started encoder move...");
-    while (this.linearOpMode.opModeIsActive() && Math.abs(motorRight.getCurrentPosition() - targetPositionRight) + Math.abs(motorLeft.getCurrentPosition() - targetPositionLeft) > Config.ENCODER_MOVEMENT_TOLERANCE) {
-        this.waitForNextHardwareCycle();
-    }
-    linearOpMode.telemetry.addData(TAG, "Finished encoder move...");
-
-    this.stopDriveMotors();
+drive.moveFreely(leftPower, rightPower);
+linearOpMode.telemetry.update();
 }
 ```
