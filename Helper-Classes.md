@@ -8,3 +8,5 @@ setLeftServoUp | Moves the left servo into storage position | Servos
 setLeftServoDown | Moves the left servo into pressing position | Servos
 setRightServoUp | Moves the right servo into storage position | Servos
 setRightServoDown | Moves the right servo into pressing position | Servos
+setLeftServoPosition | Moves the left servo to the specified position | Servos
+setRightServoPosition | Moves the right servo to the specified position | Servos
