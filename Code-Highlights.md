@@ -1,5 +1,6 @@
 ### The Vuforia target-seeking method:
-```while (linearOpMode.opModeIsActive()) {                                                                                                                            
+```
+while (linearOpMode.opModeIsActive()) {                                                                                                                            
     vuforiaNav.getNearestBeaconLocation();                                                                                                                         
     location = vuforiaNav.getLocation();                                                                                                                           
     locationTelemetry.setValue(Arrays.toString(location));                                                                                                         
