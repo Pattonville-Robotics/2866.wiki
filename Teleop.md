@@ -30,19 +30,19 @@
 </tr>
 <tr>
 <td>A</td>
-<td>Move lift down</td>
-</tr>
-<tr>
-<td>B</td>
-<td>Calibrate gyro</td>
-</tr>
-<tr>
-<td>X</td>
 <td>None</td>
 </tr>
 <tr>
+<td>B</td>
+<td>Right Presser</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Left Presser</td>
+</tr>
+<tr>
 <td>Y</td>
-<td>Move lift up</td>
+<td>None</td>
 </tr>
 </table>
 <table>
@@ -52,19 +52,19 @@
 </tr>
 <tr>
 <td>UP</td>
-<td>Move arm up</td>
+<td>None</td>
 </tr>
 <tr>
 <td>DOWN</td>
-<td>Move arm down</td>
+<td>None</td>
 </tr>
 <tr>
 <td>LEFT</td>
-<td>Toggle left zip release</td>
+<td>None</td>
 </tr>
 <tr>
 <td>RIGHT</td>
-<td>Toggle right zip release</td>
+<td>None</td>
 </tr>
 </table>
 <table>
@@ -74,11 +74,11 @@
 </tr>
 <tr>
 <td>LEFT</td>
-<td>Move chain backwards</td>
+<td>None</td>
 </tr>
 <tr>
 <td>RIGHT</td>
-<td>Move chain forwards</td>
+<td>None</td>
 </tr>
 </table>
 <table>
