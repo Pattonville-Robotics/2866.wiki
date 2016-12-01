@@ -11,6 +11,8 @@ To find the values we followed this procedure:
 
 The reason this works is because all functions involved with finding the circumference of the wheel and the distance travelled are linear. Any composition of linear functions is itself a linear function, so we can use a simple ratio to correct the value.
 
+This same system can be used to find the wheel circumference. However, the ratio is the reciprocal of the linear case because there are two levels of circular motion to compute.
+
 Data | Value
 ---- | -----
 Wheel Gear Ratio | 92 : 42
