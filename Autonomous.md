@@ -4,8 +4,9 @@ Each autonomous has a Red and a Blue variant, with angles reflected. We use a `C
 
 Name | Function | Expected Points
 ---- | -------- | ---------------
-Bucket-Mountain-1 | Starts in the middle of the empty wall and travels along the border. Dumps the climbers into the bucket and then scales the mountain. | 30 points
-Bucket-Mountain-2 | Starts on the right edge of the square on the mountain side of the empty wall and travels along the border. Dumps the climbers into the bucket and then scales the mountain. | 30 points
-Bucket-Mountain-3 | Starts at a 45° on the far end of the empty wall and travels along the border. Dumps the climbers into the bucket and then scales the mountain. | 30 points
-Bucket-Park-1 | Starts at the same position as Bucket-Mountain 1, in the middle of the square. Travels along border, dumps climbers into bucket, parks in the floor goal. | 25 points
-Bucket-Park-2 | Starts at the same position as Bucket-Mountain 2, on the right of the square. Travels along border, dumps climbers into bucket, parks in the floor goal. | 25 points
+Tile 1 to Ball | Starts in the first tile, knocks the cap ball off, and parks on the center | 10 points
+Tile 2 to Ball | Starts in the second tile, knocks the cap ball off, and parks on the center | 10 points
+Tile 3 to Ball | Starts in the third tile, knocks the cap ball off, and parks on the center | 10 points
+Tile 1 to Beacons | Starts in the first tile, presses both beacons, knocks the cap ball off, and parks on the center | 70 points
+Tile 2 to Beacons | Starts in the second tile, presses both beacons, knocks the cap ball off, and parks on the center | 70 points
+Tile 3 to Beacons | Starts in the third tile, presses both beacons, knocks the cap ball off, and parks on the center | 70 points
