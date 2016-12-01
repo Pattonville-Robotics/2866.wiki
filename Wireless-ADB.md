@@ -12,3 +12,11 @@
 10. You should now be able to unplug your device from the USB connection and send applications to it as normal.
 
 These steps **need** to be performed every time the phone loses connection.
+
+# An Easier Way
+
+1. Download Android Studio and install the ADB WIFI plugin
+2. Connect your phone to your computer using USB
+3. Ensure the computer and phone are on the same network
+4. Press the ADB USB to WIFI button
+5. Disconnect the phone and test the wireless connection
